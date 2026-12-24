@@ -1,0 +1,4 @@
+name: FunnyItems
+version: 1.0
+main: ru.funnyitems.FunnyItems
+api-version: '26.2'
